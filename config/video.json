@@ -1,0 +1,18 @@
+{
+  "title":"VIET NAM — GOC NHIN TOAN CAU",
+  "subtitle":"Cinematic Map Demo | AI Agent Studio",
+  "durationSeconds":15,
+  "fps":12,
+  "width":540,
+  "height":960,
+  "centerStart":[105.8,19.8],
+  "centerEnd":[106.7,10.8],
+  "zoomStart":4.2,
+  "zoomEnd":7.2,
+  "pitchStart":20,
+  "pitchEnd":65,
+  "bearingStart":-15,
+  "bearingEnd":25,
+  "mapStyle":"osm",
+  "voiceoverText":"Từ góc nhìn toàn cầu, Việt Nam nằm ở vị trí chiến lược của Đông Nam Á. Hãy cùng khám phá những kết nối đang định hình tương lai khu vực."
+}
